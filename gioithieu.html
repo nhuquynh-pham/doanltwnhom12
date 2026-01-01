@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nhóm 12 — Giới thiệu</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- CSS riêng -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <!-- THANH CHÀO & HEADER -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="top-left ps-0">Chào mừng bạn đến với nhóm 12!</div>
+      <div class="top-right pe-0">Hotline: <span class="fw-bold">1900 7654</span></div>
+    </div>
+  </div>
+
+  <header class="site-header border-bottom">
+    <div class="container d-flex align-items-center justify-content-between py-3">
+      <div class="d-flex align-items-center header-left">
+        <img src="image/logo.png" alt="Nhóm 12" class="site-logo">
+      </div>
+
+      <div class="header-center">
+        <div class="search-wrap">
+          <input type="text" class="form-control search-input" placeholder="Tìm kiếm...">
+          <button class="btn search-btn"><i class="bi bi-search"></i></button>
+        </div>
+      </div>
+
+      <div class="header-right d-flex align-items-center gap-3">
+        <a href="cart.html" class="btn btn-light btn-pills"><i class="bi bi-cart"></i> <span class="d-none d-md-inline">Giỏ hàng</span></a>
+        <a href="taikhoan.html" class="btn btn-light btn-pills"><i class="bi bi-person"></i> <span class="d-none d-md-inline">Tài khoản</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THANH MENU -->
+  <nav class="menu-row">
+    <div class="container d-flex align-items-center justify-content-between py-2">
+      <div>
+        <div class="dropdown category-dropdown">
+            <button class="btn btn-category dropdown-toggle" 
+                    type="button" 
+                    id="categoryMenuButton" 
+                    data-bs-toggle="dropdown" 
+                    aria-expanded="false">
+              <i class="bi bi-list"></i> DANH MỤC SẢN PHẨM
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="categoryMenuButton">
+              <li><a class="dropdown-item" href="doanvat.html"><i class="bi bi-caret-right-fill"></i> Đồ ăn vặt</a></li>
+              <li><a class="dropdown-item" href="douong.html"><i class="bi bi-caret-right-fill"></i> Đồ uống</a></li>
+              <li><a class="dropdown-item" href="pizza.html"><i class="bi bi-caret-right-fill"></i> Pizza</a></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-caret-right-fill"></i> Hamburger</a></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-caret-right-fill"></i> Các món gà</a></li>
+            </ul>
+        </div>
+      </div>
+      
+      <div class="d-flex align-items-center">
+        <ul class="nav main-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gioithieu.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Thực đơn</a></li>
+          <li class="nav-item"><a class="nav-link" href="tintuc.html">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+        </ul>
+        <a href="muahangnhanh.html" class="btn btn-buy ms-3">Mua hàng nhanh</a>
+      </div>
+    </div>
+  </nav>
+  <!--GIỚI THIỆU + TẦM NHÌN + MỤC TIÊU-->  
+     <section class="about py-5">
+    <div class="container">
+      <div class="row align-items-start">
+        <div class="col-md-5 mb-4 mb-md-0">
+          <img src="image/gioithieu1.png" alt="Giới thiệu" class="img-fluid rounded shadow-sm">
+        </div>
+
+        <div class="col-md-7">
+          <h3 class="fw-bold text-danger">NHÓM 12 RESTAURANT</h3>
+          <h6 class="text-muted mb-3">Nhanh chóng, Tiện lợi, Ngon miệng</h6>
+          <ul class="about-list">
+            <p>Ẩm thực nhanh (fast food) đang ngày càng trở thành xu hướng phổ biến tại nhiều quốc gia phát triển. 
+              Không chỉ tiện lợi, đồ ăn nhanh ngày nay còn được chú trọng về chất lượng, hương vị và an toàn vệ sinh thực phẩm.</p>
+            <p>Trước đây, mô hình kinh doanh đồ ăn nhanh chỉ xuất hiện ở một số chuỗi nhà hàng lớn tại các đô thị lớn. 
+              Tuy nhiên, hiện nay loại hình này đã phát triển mạnh mẽ, phổ biến khắp mọi nơi, từ trung tâm thành phố đến các khu dân cư.</p>
+            <p>Ở nhiều nước châu Âu và Mỹ, đồ ăn nhanh đã được nâng tầm với sự đa dạng về món ăn, quy trình chế biến chuyên nghiệp 
+              và dịch vụ giao hàng tận nơi cực kỳ tiện lợi.</p>
+          </ul>
+        </div>
+      </div>
+      
+      <section class="vision-mission py-5">
+        <div class="container">
+          <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+              <h4 class="fw-bold text-danger">TẦM NHÌN</h4>
+              <h6 class="text-muted mb-3">Tầm nhìn của chúng tôi</h6>
+              <p>Hiểu được xu thế đó, chúng tôi đã xây dựng trang web chuyên cung cấp và phân phối đồ ăn nhanh chất lượng cao, phục vụ nhu cầu của khách hàng Việt Nam một cách nhanh chóng và hiện đại.</p>
+              <p>Chúng tôi mong muốn mang đến trải nghiệm đặt món trực tuyến dễ dàng, thực đơn phong phú, phù hợp với khẩu vị và mức tiêu thụ của người Việt, đồng thời đảm bảo các tiêu chuẩn vệ sinh an toàn thực phẩm.</p>
+            </div>
+            <div class="col-md-6">
+              <img src="image/gioithieu2.jpg" alt="Tầm nhìn" class="img-fluid rounded shadow-sm">
+            </div>
+          </div>
+
+          <div class="row align-items-center flex-md-row-reverse">
+            <div class="col-md-6">
+              <img src="image/gioithieu3.jpg" alt="Mục tiêu" class="img-fluid rounded shadow-sm">
+            </div>
+            <div class="col-md-6">
+              <h4 class="fw-bold text-danger">MỤC TIÊU</h4>
+              <h6 class="text-muted mb-3">Mục tiêu của chúng tôi</h6>
+              <p>Hiện tại, FastFood Express đã hợp tác với nhiều chuỗi cửa hàng và đối tác giao hàng lớn tại Nghệ An. Trong thời gian tới, chúng tôi sẽ mở rộng hệ thống phân phối đến nhiều tỉnh thành trên cả nước, đưa các bữa ăn nhanh, ngon và tiện lợi đến gần hơn với mọi gia đình Việt.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+</section>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container py-5">
+        <div class="row">
+          
+          <div class="col-lg-4 footer-col footer-about mb-4 mb-lg-0">
+            <div class="footer-logo d-flex align-items-center mb-3">
+              <img src="image/logo.png" alt="Nhóm 12" class="me-2">
+            </div>
+            <p class="footer-about-text">Cửa hàng đồ ăn nhanh với thực đơn đa dạng, phục vụ nhanh chóng, tiện lợi, phù hợp cho mọi lứa tuổi.</p>
+            <p class="footer-contact-item"><span class="fw-bold">Địa chỉ:</span> 182 Lê Duẩn</p>
+            <p class="footer-contact-item"><span class="fw-bold">Chi nhánh:</span> 182 Lê Duẩn, Vinh, Nghệ An</p>
+            <p class="footer-contact-item"><span class="fw-bold">Điện thoại:</span> 0325315843</p>
+            <p class="footer-contact-item"><span class="fw-bold">Email:</span> nhom12@gmail.com</p>
+          </div>
+
+          <div class="col-lg-2 col-md-4 footer-col">
+            <h6 class="footer-heading">CHÍNH SÁCH</h6>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#">Chính sách thành viên</a></li>
+              <li><a href="#">Chính sách thanh toán</a></li>
+              <li><a href="#">Chính sách đổi sản phẩm</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+              <li><a href="#">Chính sách giao hàng</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-4 footer-col">
+            <h6 class="footer-heading">HƯỚNG DẪN</h6>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#">Hướng dẫn mua hàng</a></li>
+              <li><a href="#">Hướng dẫn đổi trả</a></li>
+              <li><a href="#">Hướng dẫn thanh toán</a></li>
+              <li><a href="#">Tìm kiếm</a></li>
+              <li><a href="#">Liên hệ</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-4 footer-col footer-social">
+            <h6 class="footer-heading">KẾT NỐI VỚI CHÚNG TÔI</h6>
+            <div class="social-icons d-flex gap-2">
+              <a href="#" class="social-icon facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-icon twitter"><i class="bi bi-twitter"></i></a>
+              <a href="#" class="social-icon youtube"><i class="bi bi-youtube"></i></a>
+              <a href="#" class="social-icon instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom py-3 text-center text-white">
+        <div class="container">
+          <small>&copy; 2025 Nhóm 12. All rights reserved.</small>
+        </div>
+    </div>
+  </footer>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

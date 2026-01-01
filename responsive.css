@@ -1,0 +1,147 @@
+
+/* ===== MOBILE + TABLET (<=1024px) ===== */
+@media (max-width: 1024px) {
+
+  /* ---------- TOP BAR ---------- */
+  .top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+  }
+
+  /* ---------- HEADER ---------- */
+  .site-header .container {
+    display: grid;
+    grid-template-columns: 60px 1fr 120px;
+    grid-template-rows: auto auto;
+    gap: 12px;
+    align-items: center;
+  }
+
+  /* LOGO */
+  .site-logo {
+    width: 58px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  /* ---------- GIỎ + TÀI KHOẢN ---------- */
+  .header-right {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .header-right .btn-pills {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .header-right .btn-pills span {
+    display: none; 
+  }
+
+  /* ---------- SEARCH ---------- */
+  .header-center {
+    grid-column: 1 / 4;
+    width: 100%;
+  }
+
+  .search-wrap {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 26px;
+  }
+
+  /* ---------- MENU ROW ---------- */
+  .menu-row .container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .menu-row .container::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* DANH MỤC */
+  .btn-category {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  /* NAV */
+  .main-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .main-nav .nav-link {
+    white-space: nowrap;
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  /* MUA HÀNG NHANH */
+  .btn-buy {
+    white-space: nowrap;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 20px;
+  }
+
+  /* ---------- DANH MỤC NỔI BẬT ---------- */
+  .featured-categories .row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+  }
+
+  .featured-categories .row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .featured-categories .col {
+    flex: 0 0 auto;
+    width: 120px;
+  }
+
+  .category-img-wrap {
+    height: 64px;
+  }
+
+  .category-name {
+    font-size: 13px;
+  }
+}
+
+/* ===== MOBILE NHỎ (<=576px) ===== */
+@media (max-width: 576px) {
+
+  .top-bar {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .site-logo {
+    width: 52px;
+  }
+
+  .search-input {
+    font-size: 13px;
+  }
+
+  .featured-categories .col {
+    width: 110px;
+  }
+}
